@@ -1,0 +1,6 @@
+streamlit
+ultralytics==8.4.224
+pillow
+pandas
+opencv-python-headless==4.10.0.84
+numpy<2
