@@ -1,0 +1,1 @@
+Copy your trained best.pt into this folder and name it exactly best.pt. The expected source is /content/runs/helmet_yolov8n/weights/best.pt
